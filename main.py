@@ -47,6 +47,14 @@ def run() -> None:
         catalog_url = catalog["catalog_url"]
         dates       = catalog["dates"]
 
+        # Fixed-URL stores (Aibė, Šilas, Promo, Vynoteka) keep serving the old
+        # catalog until raskakcija.lt uploads the next one. Once its end date has
+        # passed, is_seen() reports it as new again, so without this check the
+        # same lapsed deals get OCR'd and emailed every day until the site updates.
+        if _is_expired(dates, today):
+            log.info("[%s] Catalog ended %s — waiting for the next one.", store_name, dates["to"])
+            continue
+
         if is_seen(catalog_url):
             log.info("[%s] Already seen %s — skipping.", store_name, catalog_url)
             continue
@@ -169,6 +177,14 @@ def main() -> None:
     except KeyboardInterrupt:
         log.info("Shutting down.")
         sys.exit(0)
+
+
+def _is_expired(dates: dict, today: date) -> bool:
+    """True when the catalog's end date is known and already behind us."""
+    try:
+        return date.fromisoformat(dates.get("to", "")) < today
+    except ValueError:
+        return False  # "nežinoma" or malformed: can't tell, so process it
 
 
 def _format_snippet(deal: dict) -> str:
