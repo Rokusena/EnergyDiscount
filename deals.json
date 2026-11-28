@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:19:26Z",
+  "generated_at": "2026-11-28T16:07:08Z",
   "deals": [
     {
       "store": "Promo",
@@ -22,28 +22,6 @@
       "catalog_url": "https://www.raskakcija.lt/promo-leidinys.htm",
       "discount_percent": 13,
       "price_per_liter": 5.83
-    },
-    {
-      "store": "Lidl",
-      "product": "Kong Strong 0.5l Tropinių vaisių",
-      "price": 0.69,
-      "old_price": 0.89,
-      "valid_until": "2026-11-29",
-      "scraped_at": "2026-11-21T15:12:51Z",
-      "catalog_url": "https://www.raskakcija.lt/naujausias-lidl-kaininis-katalogas-20261123--20261129.htm",
-      "discount_percent": 22,
-      "price_per_liter": 1.38
-    },
-    {
-      "store": "Lidl",
-      "product": "Monster Mega 0.553l arba Mega Ultra Zero",
-      "price": 1.15,
-      "old_price": null,
-      "valid_until": "2026-11-29",
-      "scraped_at": "2026-11-21T15:12:51Z",
-      "catalog_url": "https://www.raskakcija.lt/naujausias-lidl-kaininis-katalogas-20261123--20261129.htm",
-      "discount_percent": null,
-      "price_per_liter": 2.08
     },
     {
       "store": "IKI",
@@ -110,6 +88,17 @@
       "catalog_url": "https://www.raskakcija.lt/naujausias-rimi-kaininis-katalogas-20261124--20261130.htm",
       "discount_percent": 26,
       "price_per_liter": 4.76
+    },
+    {
+      "store": "Lidl",
+      "product": "Kong Strong 500 ml Colossus",
+      "price": 0.59,
+      "old_price": 0.75,
+      "valid_until": "2026-12-06",
+      "scraped_at": "2026-11-28T16:04:42Z",
+      "catalog_url": "https://www.raskakcija.lt/naujausias-lidl-kaininis-katalogas-20261130--20261206.htm",
+      "discount_percent": 21,
+      "price_per_liter": 1.18
     }
   ]
 }

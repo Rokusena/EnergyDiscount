@@ -28,7 +28,7 @@
     "expires": "2026-12-01"
   },
   "https://www.raskakcija.lt/aibe-leidinys.htm": {
-    "seen_at": "2026-11-27T17:19:26.937485+00:00",
+    "seen_at": "2026-11-28T16:07:08.470165+00:00",
     "expires": "2026-11-24"
   },
   "https://www.raskakcija.lt/vynoteka-leidinys.htm": {
@@ -218,5 +218,9 @@
   "https://www.raskakcija.lt/naujausias-norfa-kaininis-katalogas-20261126--20261209.htm": {
     "seen_at": "2026-11-25T17:55:13.483008+00:00",
     "expires": "2026-12-09"
+  },
+  "https://www.raskakcija.lt/naujausias-lidl-kaininis-katalogas-20261130--20261206.htm": {
+    "seen_at": "2026-11-28T16:04:42.983270+00:00",
+    "expires": "2026-12-06"
   }
 }
