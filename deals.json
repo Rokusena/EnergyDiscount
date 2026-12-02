@@ -1,28 +1,6 @@
 {
-  "generated_at": "2026-11-30T20:05:24Z",
+  "generated_at": "2026-12-02T04:05:34Z",
   "deals": [
-    {
-      "store": "Promo",
-      "product": "Monster 0.5l, various variants",
-      "price": 1.19,
-      "old_price": 1.59,
-      "valid_until": "2026-12-01",
-      "scraped_at": "2026-11-18T16:19:08Z",
-      "catalog_url": "https://www.raskakcija.lt/promo-leidinys.htm",
-      "discount_percent": 25,
-      "price_per_liter": 2.38
-    },
-    {
-      "store": "Promo",
-      "product": "Red Bull Advent Calendar 24 x 0.25l",
-      "price": 34.99,
-      "old_price": 39.99,
-      "valid_until": "2026-12-01",
-      "scraped_at": "2026-11-18T16:19:08Z",
-      "catalog_url": "https://www.raskakcija.lt/promo-leidinys.htm",
-      "discount_percent": 13,
-      "price_per_liter": 5.83
-    },
     {
       "store": "Vynoteka",
       "product": "Cult 0.5l, 7 rūšių",
@@ -44,17 +22,6 @@
       "catalog_url": "https://www.raskakcija.lt/vynoteka-leidinys.htm",
       "discount_percent": 22,
       "price_per_liter": 2.76
-    },
-    {
-      "store": "Rimi",
-      "product": "Red Bull 355 ml, 2 rūšys",
-      "price": 1.69,
-      "old_price": 2.29,
-      "valid_until": "2026-11-30",
-      "scraped_at": "2026-11-24T18:47:00Z",
-      "catalog_url": "https://www.raskakcija.lt/naujausias-rimi-kaininis-katalogas-20261124--20261130.htm",
-      "discount_percent": 26,
-      "price_per_liter": 4.76
     },
     {
       "store": "Lidl",
@@ -121,6 +88,17 @@
       "catalog_url": "https://www.raskakcija.lt/aibe-leidinys.htm",
       "discount_percent": null,
       "price_per_liter": 1.58
+    },
+    {
+      "store": "Rimi",
+      "product": "Red Bull 0.25l (12 rūšių)",
+      "price": 1.19,
+      "old_price": 1.69,
+      "valid_until": "2026-12-07",
+      "scraped_at": "2026-12-02T04:05:34Z",
+      "catalog_url": "https://www.raskakcija.lt/naujausias-rimi-kaininis-katalogas-20261201--20261207.htm",
+      "discount_percent": 30,
+      "price_per_liter": 4.76
     }
   ]
 }
