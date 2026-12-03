@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:05:34Z",
+  "generated_at": "2026-12-03T08:47:21Z",
   "deals": [
     {
       "store": "Vynoteka",
@@ -99,6 +99,17 @@
       "catalog_url": "https://www.raskakcija.lt/naujausias-rimi-kaininis-katalogas-20261201--20261207.htm",
       "discount_percent": 30,
       "price_per_liter": 4.76
+    },
+    {
+      "store": "Promo",
+      "product": "Red Bull 0.25l",
+      "price": 1.29,
+      "old_price": 1.65,
+      "valid_until": "2026-12-15",
+      "scraped_at": "2026-12-03T08:47:21Z",
+      "catalog_url": "https://www.raskakcija.lt/promo-leidinys.htm",
+      "discount_percent": 22,
+      "price_per_liter": 5.16
     }
   ]
 }
