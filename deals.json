@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:43:22Z",
+  "generated_at": "2026-12-05T16:12:49Z",
   "deals": [
     {
       "store": "Vynoteka",
@@ -22,17 +22,6 @@
       "catalog_url": "https://www.raskakcija.lt/vynoteka-leidinys.htm",
       "discount_percent": 22,
       "price_per_liter": 2.76
-    },
-    {
-      "store": "Lidl",
-      "product": "Kong Strong 500 ml Colossus",
-      "price": 0.59,
-      "old_price": 0.75,
-      "valid_until": "2026-12-06",
-      "scraped_at": "2026-11-28T16:04:42Z",
-      "catalog_url": "https://www.raskakcija.lt/naujausias-lidl-kaininis-katalogas-20261130--20261206.htm",
-      "discount_percent": 21,
-      "price_per_liter": 1.18
     },
     {
       "store": "IKI",
