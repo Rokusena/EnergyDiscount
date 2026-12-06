@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:12:49Z",
+  "generated_at": "2026-12-06T16:17:19Z",
   "deals": [
     {
       "store": "Vynoteka",
@@ -22,28 +22,6 @@
       "catalog_url": "https://www.raskakcija.lt/vynoteka-leidinys.htm",
       "discount_percent": 22,
       "price_per_liter": 2.76
-    },
-    {
-      "store": "IKI",
-      "product": "Battery 330 ml / 500 ml, įvairių rūšių",
-      "price": 0.85,
-      "old_price": 1.89,
-      "valid_until": "2026-12-06",
-      "scraped_at": "2026-11-29T16:09:21Z",
-      "catalog_url": "https://www.raskakcija.lt/naujausias-iki-kaininis-katalogas-20261130--20261206.htm",
-      "discount_percent": 55,
-      "price_per_liter": 2.58
-    },
-    {
-      "store": "IKI",
-      "product": "Red Bull 250 ml, įvairių rūšių",
-      "price": 1.29,
-      "old_price": 1.69,
-      "valid_until": "2026-12-06",
-      "scraped_at": "2026-11-29T16:09:21Z",
-      "catalog_url": "https://www.raskakcija.lt/naujausias-iki-kaininis-katalogas-20261130--20261206.htm",
-      "discount_percent": 24,
-      "price_per_liter": 5.16
     },
     {
       "store": "Maxima",
@@ -99,6 +77,17 @@
       "catalog_url": "https://www.raskakcija.lt/promo-leidinys.htm",
       "discount_percent": 22,
       "price_per_liter": 5.16
+    },
+    {
+      "store": "IKI",
+      "product": "Monster 0.553l",
+      "price": 1.29,
+      "old_price": 1.99,
+      "valid_until": "2026-12-13",
+      "scraped_at": "2026-12-06T16:17:19Z",
+      "catalog_url": "https://www.raskakcija.lt/naujausias-iki-kaininis-katalogas-20261207--20261213.htm",
+      "discount_percent": 35,
+      "price_per_liter": 2.33
     }
   ]
 }
