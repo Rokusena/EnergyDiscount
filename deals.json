@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:38:34Z",
+  "generated_at": "2026-12-08T19:27:31Z",
   "deals": [
     {
       "store": "Aibė",
@@ -22,17 +22,6 @@
       "catalog_url": "https://www.raskakcija.lt/aibe-leidinys.htm",
       "discount_percent": null,
       "price_per_liter": 1.58
-    },
-    {
-      "store": "Rimi",
-      "product": "Red Bull 0.25l (12 rūšių)",
-      "price": 1.19,
-      "old_price": 1.69,
-      "valid_until": "2026-12-07",
-      "scraped_at": "2026-12-02T04:05:34Z",
-      "catalog_url": "https://www.raskakcija.lt/naujausias-rimi-kaininis-katalogas-20261201--20261207.htm",
-      "discount_percent": 30,
-      "price_per_liter": 4.76
     },
     {
       "store": "Promo",
