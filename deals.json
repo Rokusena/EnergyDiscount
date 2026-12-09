@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:27:31Z",
+  "generated_at": "2026-12-09T22:13:32Z",
   "deals": [
     {
       "store": "Aibė",
@@ -55,6 +55,17 @@
       "catalog_url": "https://www.raskakcija.lt/vynoteka-leidinys.htm",
       "discount_percent": null,
       "price_per_liter": 5.61
+    },
+    {
+      "store": "Norfa",
+      "product": "CULT 0.5l, įvairių rūšių",
+      "price": 0.8,
+      "old_price": 1.65,
+      "valid_until": "2027-01-04",
+      "scraped_at": "2026-12-09T22:13:32Z",
+      "catalog_url": "https://www.raskakcija.lt/naujausias-norfa-kaininis-katalogas-20261210--20270104.htm",
+      "discount_percent": 52,
+      "price_per_liter": 1.6
     }
   ]
 }
