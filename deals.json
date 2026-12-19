@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:42:13Z",
+  "generated_at": "2026-12-19T13:01:51Z",
   "deals": [
     {
       "store": "Vynoteka",
@@ -77,6 +77,17 @@
       "catalog_url": "https://www.raskakcija.lt/aibe-leidinys.htm",
       "discount_percent": null,
       "price_per_liter": 2.3
+    },
+    {
+      "store": "Lidl",
+      "product": "Monster 500 ml įvairių rūšių",
+      "price": 0.99,
+      "old_price": null,
+      "valid_until": "2026-12-27",
+      "scraped_at": "2026-12-19T13:01:51Z",
+      "catalog_url": "https://www.raskakcija.lt/naujausias-lidl-kaininis-katalogas-20261221--20261227.htm",
+      "discount_percent": null,
+      "price_per_liter": 1.98
     }
   ]
 }
