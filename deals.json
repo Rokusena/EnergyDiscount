@@ -1,17 +1,6 @@
 {
-  "generated_at": "2026-12-20T13:10:39Z",
+  "generated_at": "2026-12-21T16:42:38Z",
   "deals": [
-    {
-      "store": "Vynoteka",
-      "product": "Red Bull 0.355l, 2 rūšių",
-      "price": 1.99,
-      "old_price": null,
-      "valid_until": "2026-12-20",
-      "scraped_at": "2026-12-07T20:38:34Z",
-      "catalog_url": "https://www.raskakcija.lt/vynoteka-leidinys.htm",
-      "discount_percent": null,
-      "price_per_liter": 5.61
-    },
     {
       "store": "Norfa",
       "product": "CULT 0.5l, įvairių rūšių",
@@ -88,6 +77,17 @@
       "catalog_url": "https://www.raskakcija.lt/naujausias-iki-kaininis-katalogas-20261221--20261227.htm",
       "discount_percent": null,
       "price_per_liter": 3.38
+    },
+    {
+      "store": "Vynoteka",
+      "product": "Monster 0.5l (6 rūšių)",
+      "price": 0.99,
+      "old_price": null,
+      "valid_until": "2027-01-06",
+      "scraped_at": "2026-12-21T16:42:38Z",
+      "catalog_url": "https://www.raskakcija.lt/vynoteka-leidinys.htm",
+      "discount_percent": null,
+      "price_per_liter": 1.98
     }
   ]
 }
