@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:03:12Z",
+  "generated_at": "2026-12-27T14:24:01Z",
   "deals": [
     {
       "store": "Norfa",
@@ -57,17 +57,6 @@
       "price_per_liter": 2.3
     },
     {
-      "store": "IKI",
-      "product": "Dynamit 0.5 l",
-      "price": 1.69,
-      "old_price": null,
-      "valid_until": "2026-12-27",
-      "scraped_at": "2026-12-20T13:10:39Z",
-      "catalog_url": "https://www.raskakcija.lt/naujausias-iki-kaininis-katalogas-20261221--20261227.htm",
-      "discount_percent": null,
-      "price_per_liter": 3.38
-    },
-    {
       "store": "Vynoteka",
       "product": "Monster 0.5l (6 rūšių)",
       "price": 0.99,
@@ -99,6 +88,39 @@
       "catalog_url": "https://www.raskakcija.lt/naujausias-lidl-kaininis-katalogas-20261228--20270103.htm",
       "discount_percent": null,
       "price_per_liter": 1.98
+    },
+    {
+      "store": "IKI",
+      "product": "Red Bull 250 ml, įvairių rūšių",
+      "price": 1.29,
+      "old_price": 1.69,
+      "valid_until": "2027-01-03",
+      "scraped_at": "2026-12-27T14:24:01Z",
+      "catalog_url": "https://www.raskakcija.lt/naujausias-iki-kaininis-katalogas-20261228--20270103.htm",
+      "discount_percent": 24,
+      "price_per_liter": 5.16
+    },
+    {
+      "store": "IKI",
+      "product": "Monster 500 ml, įvairių rūšių",
+      "price": 11.0,
+      "old_price": null,
+      "valid_until": "2027-01-03",
+      "scraped_at": "2026-12-27T14:24:01Z",
+      "catalog_url": "https://www.raskakcija.lt/naujausias-iki-kaininis-katalogas-20261228--20270103.htm",
+      "discount_percent": null,
+      "price_per_liter": 22.0
+    },
+    {
+      "store": "IKI",
+      "product": "Battery 330 ml / 0.5 l, įvairių rūšių",
+      "price": 0.99,
+      "old_price": 1.89,
+      "valid_until": "2027-01-03",
+      "scraped_at": "2026-12-27T14:24:01Z",
+      "catalog_url": "https://www.raskakcija.lt/naujausias-iki-kaininis-katalogas-20261228--20270103.htm",
+      "discount_percent": 48,
+      "price_per_liter": 3.0
     }
   ]
 }
