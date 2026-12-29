@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:36:56Z",
+  "generated_at": "2026-12-29T15:43:38Z",
   "deals": [
     {
       "store": "Norfa",
@@ -11,17 +11,6 @@
       "catalog_url": "https://www.raskakcija.lt/naujausias-norfa-kaininis-katalogas-20261210--20270104.htm",
       "discount_percent": 52,
       "price_per_liter": 1.6
-    },
-    {
-      "store": "Rimi",
-      "product": "Red Bull 0.355l",
-      "price": 1.69,
-      "old_price": 2.29,
-      "valid_until": "2026-12-28",
-      "scraped_at": "2026-12-16T02:55:10Z",
-      "catalog_url": "https://www.raskakcija.lt/naujausias-rimi-kaininis-katalogas-20261215--20261228.htm",
-      "discount_percent": 26,
-      "price_per_liter": 4.76
     },
     {
       "store": "Promo",
